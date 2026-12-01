@@ -2,6 +2,9 @@
 
 A personal portfolio site built with Streamlit: my internships, projects and how my skills grew, shown through dashboards-style pages, diagrams and photos.
 
+**Live site: <https://xujie-portfolio.streamlit.app/>**
+<sub>Streamlit Community Cloud puts idle apps to sleep; if you see a wake-up screen, click the button and wait a few seconds.</sub>
+
 ![Home page](docs/hero.png)
 
 ## What’s inside
@@ -23,8 +26,7 @@ streamlit run app.py
 
 ## Deploy
 
-1. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-2. Create an app from this repository with `app.py` as the main file.
+The site is deployed on [Streamlit Community Cloud](https://share.streamlit.io) from the `main` branch, with `app.py` as the main file. Every push to `main` redeploys it automatically.
 
 ## Stack
 
